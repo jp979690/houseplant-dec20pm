@@ -4,7 +4,8 @@ import os
 
 TEXT = "Water me or don't, honestly - I've made peace with the windowsill, and the dust and I are in a committed relationship now."
 
-# The gate allows at most 160 characters including the final newline.
+# The gate allows at most 160 characters including the final newline,
+# and the line itself must stay on one line with no explanation around it.
 assert len(TEXT) + 1 <= 160
 assert "\n" not in TEXT
 
